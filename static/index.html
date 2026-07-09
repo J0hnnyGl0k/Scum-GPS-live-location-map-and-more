@@ -1,0 +1,185 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>SCUM GPS</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="hud">
+    <strong>SCUM GPS</strong>
+    <span id="coords">Waiting...</span>
+    <div id="nav-status">No destination</div>
+    <div id="compass">N</div>
+
+    <div id="coord-search">
+      <input id="coord-input" placeholder="X Y Z or X,Y,Z">
+      <button id="coord-go">Go</button>
+      <button id="coord-clear">Clear</button>
+    </div>
+  </div>
+
+  <div id="controls">
+    <label id="follow-toggle">
+      <input type="checkbox" id="follow-player" checked>
+      Follow
+    </label>
+
+    <label class="toggle-control">
+      <input type="checkbox" id="show-marker-panel" checked>
+      Markers Panel
+    </label>
+
+    <label class="toggle-control">
+      <input type="checkbox" id="show-compass" checked>
+      Compass
+    </label>
+
+    <label class="toggle-control">
+      <input type="checkbox" id="show-facing" checked>
+      Facing Arrow
+    </label>
+
+    <button id="zoom-in">+</button>
+    <button id="zoom-out">−</button>
+    <button id="reset-view">Reset</button>
+    <button id="fullscreen-btn">Fullscreen</button>
+  </div>
+
+  <div id="marker-panel">
+    <div class="panel-section">
+      <strong id="category-form-title">Create Category</strong>
+
+      <div id="category-form">
+        <input id="category-name" placeholder="Category name">
+
+        <select id="category-shape">
+          <option value="circle">Circle</option>
+          <option value="diamond">Diamond</option>
+          <option value="triangle">Triangle</option>
+          <option value="square">Square</option>
+          <option value="flag">Flag</option>
+          <option value="cross">Cross</option>
+          <option value="star">Star</option>
+          <option value="house">House</option>
+          <option value="fuel">Fuel</option>
+          <option value="skull">Skull</option>
+          <option value="shield">Shield</option>
+          <option value="airstrip">Airstrip</option>
+        </select>
+
+        <div class="category-row">
+          <input id="category-color" type="color" value="#00e5ff">
+          <input id="category-hex" value="#00e5ff" maxlength="7">
+          <button id="random-color-btn">Random</button>
+        </div>
+
+        <div class="category-row">
+          <label>
+            Size
+            <input id="category-size" type="number" min="8" max="48" value="16">
+          </label>
+
+          <label>
+            Font
+            <input id="category-font-size" type="number" min="8" max="32" value="13">
+          </label>
+        </div>
+
+        <div class="category-row">
+          <button id="add-category-btn">Add Category</button>
+          <button id="save-category-btn" style="display:none;">Save Changes</button>
+          <button id="cancel-category-edit-btn" style="display:none;">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel-section">
+      <strong>Marker Categories</strong>
+      <div id="marker-help">Right-click map or markers for options.</div>
+      <div id="category-list"></div>
+    </div>
+  </div>
+
+  <div id="marker-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="marker-modal-window" role="dialog" aria-modal="true" aria-label="Create marker">
+      <div class="marker-modal-header">
+        <strong>Create Marker</strong>
+        <button id="marker-modal-cancel" type="button">×</button>
+      </div>
+
+      <div class="marker-modal-body">
+        <div class="marker-modal-fields">
+          <label>
+            Name
+            <input id="marker-modal-name" placeholder="Marker name">
+          </label>
+
+          <label>
+            Category
+            <select id="marker-modal-category"></select>
+          </label>
+
+          <label>
+            Color
+            <div class="marker-color-row">
+              <input id="marker-modal-color" type="color" value="#00e5ff">
+              <input id="marker-modal-hex" value="#00e5ff" maxlength="7">
+            </div>
+          </label>
+
+          <div>
+            <div class="marker-modal-label">Preview</div>
+            <div id="marker-modal-preview" class="marker-modal-preview"></div>
+          </div>
+        </div>
+
+        <div class="marker-modal-icons">
+          <div class="marker-modal-label">Icon</div>
+          <div id="marker-modal-icon-grid" class="marker-icon-grid"></div>
+        </div>
+      </div>
+
+      <div class="marker-modal-actions">
+        <button id="marker-modal-save" type="button">Create Marker</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="map-context-menu" class="context-menu">
+    <button id="map-ctx-marker">Make Marker</button>
+    <button id="map-ctx-copy">Copy Coords</button>
+    <button id="map-ctx-search">Show Circle Here</button>
+  </div>
+
+  <div id="marker-context-menu" class="context-menu">
+    <button id="marker-ctx-nav">Navigate</button>
+    <button id="marker-ctx-hide">Hide Marker</button>
+    <button id="marker-ctx-rename">Rename</button>
+
+    <div class="submenu-wrapper">
+      <button id="marker-ctx-add-to">Add To ▸</button>
+      <div id="marker-category-submenu" class="submenu"></div>
+    </div>
+
+    <button id="marker-ctx-delete" class="danger-button">Delete Marker</button>
+  </div>
+
+  <div id="viewport">
+    <div id="map-wrap">
+      <img id="map" src="/static/map.jpg" draggable="false">
+      <div id="route-layer"></div>
+      <div id="grid"></div>
+      <div id="markers"></div>
+      <div id="search-point"></div>
+
+      <div id="player">
+        <div id="facing-arrow"></div>
+        <div id="player-dot"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

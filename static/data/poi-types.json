@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "bunkers",
+      "name": "Bunkers",
+      "visible": true,
+      "open": true,
+      "types": [
+        { "id": "abandoned_bunker", "name": "Abandoned Bunker", "icon": "bunker", "color": "#7A4DB3" },
+        { "id": "bunker_hatch", "name": "Bunker Hatch Door", "icon": "hatch", "color": "#7A4DB3" },
+        { "id": "bunker", "name": "Bunker", "icon": "bunker", "color": "#7A4DB3" },
+        { "id": "killbox", "name": "Killbox", "icon": "skull", "color": "#FF3333" },
+        { "id": "secret_bunker", "name": "Secret Bunker", "icon": "secret", "color": "#A855F7" },
+        { "id": "ww2_bunker", "name": "WW2 Bunker", "icon": "bunker", "color": "#8B5A2B" }
+      ]
+    },
+    {
+      "id": "construction",
+      "name": "Construction Materials",
+      "visible": true,
+      "open": false,
+      "types": [
+        { "id": "bricks", "name": "Bricks", "icon": "bricks", "color": "#C96A3A" },
+        { "id": "cement_bags", "name": "Cement Bags", "icon": "cement", "color": "#B8B8B8" },
+        { "id": "gravel_bags", "name": "Gravel Bags", "icon": "gravel", "color": "#808080" },
+        { "id": "logs", "name": "Logs", "icon": "logs", "color": "#8B5A2B" },
+        { "id": "planks", "name": "Pile Of Planks", "icon": "planks", "color": "#B8793A" }
+      ]
+    },
+    {
+      "id": "outposts",
+      "name": "Outposts / Traders",
+      "visible": true,
+      "open": false,
+      "types": [
+        { "id": "armory", "name": "Armory", "icon": "weapon", "color": "#E11D48" },
+        { "id": "fishing_supplies", "name": "Fishing Supplies", "icon": "fish", "color": "#0EA5E9" },
+        { "id": "general_goods", "name": "General Goods", "icon": "shop", "color": "#F59E0B" },
+        { "id": "hospital", "name": "Hospital", "icon": "medical", "color": "#22C55E" },
+        { "id": "mechanic", "name": "Mechanic", "icon": "wrench", "color": "#F97316" },
+        { "id": "quest_board", "name": "Quest Board", "icon": "quest", "color": "#EAB308" },
+        { "id": "saloon", "name": "Saloon", "icon": "saloon", "color": "#A16207" },
+        { "id": "outpost", "name": "Outpost", "icon": "outpost", "color": "#38BDF8" },
+        { "id": "village", "name": "Village", "icon": "village", "color": "#84CC16" }
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Other POIs",
+      "visible": true,
+      "open": false,
+      "types": [
+        { "id": "atm", "name": "ATM", "icon": "atm", "color": "#22C55E" },
+        { "id": "big_shipwreck", "name": "Big Shipwreck", "icon": "ship", "color": "#0EA5E9" },
+        { "id": "bookshelves", "name": "Bookshelves", "icon": "book", "color": "#A855F7" },
+        { "id": "cave", "name": "Cave", "icon": "cave", "color": "#78716C" },
+        { "id": "drill_press_lathe", "name": "Drill Press / Lathe", "icon": "tool", "color": "#F97316" },
+        { "id": "hunting_camp", "name": "Hunting Camp", "icon": "camp", "color": "#65A30D" },
+        { "id": "hunting_tower", "name": "Hunting Tower", "icon": "tower", "color": "#65A30D" },
+        { "id": "lockers", "name": "Lockers", "icon": "locker", "color": "#64748B" },
+        { "id": "mailbox", "name": "Mailbox", "icon": "mail", "color": "#3B82F6" },
+        { "id": "medical_container", "name": "Medical Container", "icon": "medical", "color": "#22C55E" },
+        { "id": "phone_booth", "name": "Phone Booth", "icon": "phone", "color": "#EF4444" },
+        { "id": "propane_tank", "name": "Propane Tank", "icon": "tank", "color": "#F59E0B" },
+        { "id": "red_toolbox", "name": "Red Toolbox", "icon": "toolbox", "color": "#DC2626" },
+        { "id": "sardines", "name": "Sardines", "icon": "fish", "color": "#06B6D4" },
+        { "id": "small_dock", "name": "Small Dock", "icon": "dock", "color": "#0EA5E9" },
+        { "id": "small_shipwreck", "name": "Small Shipwreck", "icon": "ship", "color": "#0284C7" },
+        { "id": "underwater_cave", "name": "Underwater Cave", "icon": "cave", "color": "#0891B2" },
+        { "id": "water_source", "name": "Water Source", "icon": "water", "color": "#38BDF8" }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "name": "Vehicles",
+      "visible": true,
+      "open": false,
+      "types": [
+        { "id": "vehicle_spawn", "name": "Vehicle Spawn", "icon": "car", "color": "#F97316" },
+        { "id": "boat_spawn", "name": "Boat Spawn", "icon": "boat", "color": "#0EA5E9" },
+        { "id": "plane_spawn", "name": "Plane Spawn", "icon": "plane", "color": "#A855F7" },
+        { "id": "helicopter_spawn", "name": "Helicopter Spawn", "icon": "helicopter", "color": "#22C55E" }
+      ]
+    },
+    {
+      "id": "personal",
+      "name": "Personal",
+      "visible": true,
+      "open": true,
+      "types": [
+        { "id": "base", "name": "Base", "icon": "house", "color": "#00FF66" },
+        { "id": "stash", "name": "Stash", "icon": "box", "color": "#FACC15" },
+        { "id": "friend_base", "name": "Friend Base", "icon": "house", "color": "#22C55E" },
+        { "id": "enemy_base", "name": "Enemy Base", "icon": "danger", "color": "#EF4444" },
+        { "id": "death_marker", "name": "Death Marker", "icon": "skull", "color": "#FF3333" },
+        { "id": "custom_marker", "name": "Custom Marker", "icon": "dot", "color": "#FFFFFF" }
+      ]
+    }
+  ]
+}

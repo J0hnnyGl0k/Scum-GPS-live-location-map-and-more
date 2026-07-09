@@ -1,0 +1,7 @@
+{
+  "host": "YOUR_SERVER_IP_HERE",
+  "port": YOUR_GAME_PORT_HERE,
+  "password": "YOUR_TOKEN_HERE",
+  "steamId": "YOUR_STEAM_ID",
+  "pollSeconds": 2.0
+}
